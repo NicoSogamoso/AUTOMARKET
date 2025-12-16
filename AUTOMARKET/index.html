@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoMarket | Compra y Vende Vehículos en Colombia</title>
+  <meta name="description" content="El marketplace líder en Colombia para comprar y vender vehículos. Encuentra tu auto, moto o camioneta ideal con confianza y seguridad.">
+  
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Rubik:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://kit.fontawesome.com/0a626c5859.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+<!-- HEADER CON MENÚ -->
+<header>
+  <div class="menu">
+    <div class="contenedor">
+      <div class="logo">
+        <i class="fas fa-car"></i>
+        <span>AutoMarket</span>
+      </div>
+      
+      <img src="imagenes/menu-icon.png" class="menu-icon" alt="Menú móvil" />
+      
+      <nav id="nav">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#como-funciona">Cómo Funciona</a></li>
+          <li><a href="#categorias">Categorías</a></li>
+          <li><a href="#ventajas">Ventajas</a></li>
+          <li><a href="#testimonios">Testimonios</a></li>
+          <li><a href="#" class="btn-login">Iniciar Sesión</a></li>
+          <li><a href="#" class="btn-publicar">Publicar Gratis</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <!-- HERO SECTION -->
+  <div class="contenedor" id="inicio">
+    <div class="contenedor-hero">
+      
+      <div class="hero-texto">
+        <h1>Compra y Vende Vehículos con Confianza</h1>
+        <p class="hero-descripcion">
+          Miles de autos, motos y camionetas esperando por ti. 
+          Encuentra tu vehículo ideal o vende el tuyo de manera rápida y segura en el marketplace #1 de Colombia.
+        </p>
+        
+        <!-- BÚSQUEDA RÁPIDA -->
+        <div class="busqueda-rapida">
+          <div class="busqueda-tabs">
+            <button class="tab-btn active" data-tab="buscar">
+              <i class="fas fa-search"></i> Buscar Vehículo
+            </button>
+            <button class="tab-btn" data-tab="publicar">
+              <i class="fas fa-plus-circle"></i> Publicar Vehículo
+            </button>
+          </div>
+          
+          <div class="busqueda-form" id="form-buscar">
+            <select class="input-search">
+              <option value="">Categoría</option>
+              <option value="auto">Automóvil</option>
+              <option value="moto">Motocicleta</option>
+              <option value="camioneta">Camioneta</option>
+              <option value="camion">Camión</option>
+            </select>
+            
+            <select class="input-search">
+              <option value="">Marca</option>
+              <option value="chevrolet">Chevrolet</option>
+              <option value="renault">Renault</option>
+              <option value="mazda">Mazda</option>
+              <option value="toyota">Toyota</option>
+            </select>
+            
+            <input type="text" class="input-search" placeholder="Precio máximo (COP)" />
+            
+            <button class="btn-buscar">
+              <i class="fas fa-search"></i> Buscar
+            </button>
+          </div>
+          
+          <div class="busqueda-form" id="form-publicar" style="display: none;">
+            <p class="publicar-texto">
+              <i class="fas fa-check-circle"></i> 
+              Publica gratis en menos de 5 minutos
+            </p>
+            <button class="btn-publicar-hero">
+              Publicar mi Vehículo <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+        
+        <div class="hero-stats">
+          <div class="stat">
+            <i class="fas fa-car"></i>
+            <div>
+              <strong>15,000+</strong>
+              <span>Vehículos Publicados</span>
+            </div>
+          </div>
+          <div class="stat">
+            <i class="fas fa-users"></i>
+            <div>
+              <strong>50,000+</strong>
+              <span>Usuarios Activos</span>
+            </div>
+          </div>
+          <div class="stat">
+            <i class="fas fa-handshake"></i>
+            <div>
+              <strong>2,500+</strong>
+              <span>Ventas Este Mes</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-imagen">
+        <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800" alt="AutoMarket Colombia" />
+        <div class="hero-badge">
+          <i class="fas fa-shield-alt"></i>
+          <span>100% Verificado</span>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- CATEGORÍAS -->
+<section id="categorias">
+  <div class="contenedor">
+    <div class="section-header">
+      <h2>Explora por Categoría</h2>
+      <p>Encuentra exactamente lo que buscas</p>
+    </div>
+    
+    <div class="categorias-grid">
+      <div class="categoria-card">
+        <div class="categoria-icon">
+          <i class="fas fa-car"></i>
+        </div>
+        <h3>Automóviles</h3>
+        <p>8,500+ disponibles</p>
+        <a href="#" class="categoria-link">Ver todos <i class="fas fa-arrow-right"></i></a>
+      </div>
+      
+      <div class="categoria-card">
+        <div class="categoria-icon">
+          <i class="fas fa-motorcycle"></i>
+        </div>
+        <h3>Motocicletas</h3>
+        <p>3,200+ disponibles</p>
+        <a href="#" class="categoria-link">Ver todos <i class="fas fa-arrow-right"></i></a>
+      </div>
+      
+      <div class="categoria-card">
+        <div class="categoria-icon">
+          <i class="fas fa-truck-pickup"></i>
+        </div>
+        <h3>Camionetas</h3>
+        <p>2,800+ disponibles</p>
+        <a href="#" class="categoria-link">Ver todos <i class="fas fa-arrow-right"></i></a>
+      </div>
+      
+      <div class="categoria-card">
+        <div class="categoria-icon">
+          <i class="fas fa-truck"></i>
+        </div>
+        <h3>Camiones</h3>
+        <p>500+ disponibles</p>
+        <a href="#" class="categoria-link">Ver todos <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CÓMO FUNCIONA -->
+<section id="como-funciona">
+  <div class="contenedor">
+    <div class="section-header">
+      <h2>¿Cómo Funciona AutoMarket?</h2>
+      <p>Simple, rápido y seguro</p>
+    </div>
+    
+    <div class="pasos-grid">
+      <div class="paso">
+        <div class="paso-numero">1</div>
+        <div class="paso-icono">
+          <i class="fas fa-user-plus"></i>
+        </div>
+        <h3>Regístrate Gratis</h3>
+        <p>Crea tu cuenta en menos de 2 minutos. No cobramos por registro ni por publicar.</p>
+      </div>
+      
+      <div class="paso">
+        <div class="paso-numero">2</div>
+        <div class="paso-icono">
+          <i class="fas fa-search"></i>
+        </div>
+        <h3>Busca o Publica</h3>
+        <p>Usa filtros avanzados para encontrar tu vehículo ideal, o publica el tuyo con fotos y detalles.</p>
+      </div>
+      
+      <div class="paso">
+        <div class="paso-numero">3</div>
+        <div class="paso-icono">
+          <i class="fas fa-comments"></i>
+        </div>
+        <h3>Conecta y Negocia</h3>
+        <p>Chatea directamente con compradores o vendedores. Agenda pruebas de manejo seguras.</p>
+      </div>
+      
+      <div class="paso">
+        <div class="paso-numero">4</div>
+        <div class="paso-icono">
+          <i class="fas fa-handshake"></i>
+        </div>
+        <h3>Cierra el Trato</h3>
+        <p>Completa tu transacción con confianza. Califica tu experiencia y ayuda a la comunidad.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VENTAJAS -->
+<section id="ventajas">
+  <div class="contenedor">
+    <div class="section-header">
+      <h2>¿Por Qué Elegir AutoMarket?</h2>
+      <p>La plataforma más confiable de Colombia</p>
+    </div>
+    
+    <div class="ventajas-grid">
+      <div class="ventaja-card">
+        <div class="ventaja-icono">
+          <i class="fas fa-shield-alt"></i>
+        </div>
+        <h3>100% Verificado</h3>
+        <p>Verificamos usuarios y publicaciones para garantizar tu seguridad. Sistema de calificaciones transparente.</p>
+      </div>
+      
+      <div class="ventaja-card">
+        <div class="ventaja-icono">
+          <i class="fas fa-bolt"></i>
+        </div>
+        <h3>Vende Rápido</h3>
+        <p>Tu vehículo visto por miles de compradores activos. Matches automáticos con interesados.</p>
+      </div>
+      
+      <div class="ventaja-card">
+        <div class="ventaja-icono">
+          <i class="fas fa-filter"></i>
+        </div>
+        <h3>Búsqueda Inteligente</h3>
+        <p>Filtros avanzados, alertas personalizadas y recomendaciones basadas en tus preferencias.</p>
+      </div>
+      
+      <div class="ventaja-card">
+        <div class="ventaja-icono">
+          <i class="fas fa-mobile-alt"></i>
+        </div>
+        <h3>100% Mobile</h3>
+        <p>Publica, busca y negocia desde tu celular. App nativa para iOS y Android.</p>
+      </div>
+      
+      <div class="ventaja-card">
+        <div class="ventaja-icono">
+          <i class="fas fa-dollar-sign"></i>
+        </div>
+        <h3>Sin Comisiones Ocultas</h3>
+        <p>Precios transparentes. Publica gratis o elige planes premium sin sorpresas.</p>
+      </div>
+      
+      <div class="ventaja-card">
+        <div class="ventaja-icono">
+          <i class="fas fa-headset"></i>
+        </div>
+        <h3>Soporte 24/7</h3>
+        <p>Equipo de soporte disponible para ayudarte en cada paso del proceso.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIOS -->
+<section id="testimonios">
+  <div class="contenedor">
+    <div class="section-header">
+      <h2>Lo Que Dicen Nuestros Usuarios</h2>
+      <p>Historias reales de éxito</p>
+    </div>
+    
+    <div class="testimonios-grid">
+      <div class="testimonio-card">
+        <div class="testimonio-estrellas">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+        <p class="testimonio-texto">
+          "Vendí mi camioneta en solo 3 días. La plataforma es super fácil de usar y recibí muchas ofertas serias. 100% recomendado."
+        </p>
+        <div class="testimonio-autor">
+          <img src="https://i.pravatar.cc/100?img=12" alt="Carlos Martínez">
+          <div>
+            <strong>Carlos Martínez</strong>
+            <span>Vendedor - Bogotá</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="testimonio-card">
+        <div class="testimonio-estrellas">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+        <p class="testimonio-texto">
+          "Encontré el auto de mis sueños al precio justo. Los filtros de búsqueda son excelentes y pude comparar varias opciones fácilmente."
+        </p>
+        <div class="testimonio-autor">
+          <img src="https://i.pravatar.cc/100?img=45" alt="María Rodríguez">
+          <div>
+            <strong>María Rodríguez</strong>
+            <span>Compradora - Medellín</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="testimonio-card">
+        <div class="testimonio-estrellas">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+        <p class="testimonio-texto">
+          "Como concesionario, AutoMarket nos ha ayudado a llegar a miles de clientes potenciales. Las herramientas para empresas son perfectas."
+        </p>
+        <div class="testimonio-autor">
+          <img src="https://i.pravatar.cc/100?img=33" alt="AutoMotriz S.A.">
+          <div>
+            <strong>AutoMotriz S.A.</strong>
+            <span>Concesionario - Cali</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ESTADÍSTICAS -->
+<section id="estadisticas">
+  <div class="contenedor">
+    <div class="estadisticas-grid">
+      <div class="stat-card">
+        <i class="fas fa-eye"></i>
+        <h3>2M+</h3>
+        <p>Visitas mensuales</p>
+      </div>
+      <div class="stat-card">
+        <i class="fas fa-car-side"></i>
+        <h3>15K+</h3>
+        <p>Vehículos activos</p>
+      </div>
+      <div class="stat-card">
+        <i class="fas fa-check-circle"></i>
+        <h3>98%</h3>
+        <p>Satisfacción</p>
+      </div>
+      <div class="stat-card">
+        <i class="fas fa-clock"></i>
+        <h3>7 días</h3>
+        <p>Tiempo promedio de venta</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <div class="contenedor">
+    <div class="section-header">
+      <h2>Contáctanos</h2>
+      <p>¿Tienes preguntas? Estamos aquí para ayudarte</p>
+    </div>
+    
+    <div class="contacto-wrapper">
+      
+      <!-- FORMULARIO DE CONTACTO -->
+      <div class="contacto-form-container">
+        <form class="contacto-form" action="#" method="POST">
+          <div class="form-group">
+            <label for="nombre">
+              <i class="fas fa-user"></i> Nombre Completo
+            </label>
+            <input 
+              type="text" 
+              id="nombre" 
+              name="nombre" 
+              placeholder="Ej: Juan Pérez" 
+              required
+            />
+          </div>
+          
+          <div class="form-group">
+            <label for="email">
+              <i class="fas fa-envelope"></i> Correo Electrónico
+            </label>
+            <input 
+              type="email" 
+              id="email" 
+              name="email" 
+              placeholder="tu@email.com" 
+              required
+            />
+          </div>
+          
+          <div class="form-group">
+            <label for="telefono">
+              <i class="fas fa-phone"></i> Teléfono
+            </label>
+            <input 
+              type="tel" 
+              id="telefono" 
+              name="telefono" 
+              placeholder="300 123 4567" 
+              required
+            />
+          </div>
+          
+          <div class="form-group">
+            <label for="asunto">
+              <i class="fas fa-tag"></i> Asunto
+            </label>
+            <select id="asunto" name="asunto" required>
+              <option value="">Selecciona un asunto</option>
+              <option value="comprar">Quiero comprar un vehículo</option>
+              <option value="vender">Quiero vender mi vehículo</option>
+              <option value="soporte">Soporte técnico</option>
+              <option value="empresas">Planes para empresas</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="mensaje">
+              <i class="fas fa-comment"></i> Mensaje
+            </label>
+            <textarea 
+              id="mensaje" 
+              name="mensaje" 
+              rows="5" 
+              placeholder="Escribe tu mensaje aquí..."
+              required
+            ></textarea>
+          </div>
+          
+          <button type="submit" class="btn-enviar">
+            <i class="fas fa-paper-plane"></i> Enviar Mensaje
+          </button>
+        </form>
+        
+        <!-- INFO DE CONTACTO -->
+        <div class="contacto-info">
+          <div class="info-item">
+            <div class="info-icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div class="info-texto">
+              <strong>Dirección</strong>
+              <p>Centro de Gestión de Mercados, Logística y TI<br>Bogotá, Colombia</p>
+            </div>
+          </div>
+          
+          <div class="info-item">
+            <div class="info-icon">
+              <i class="fas fa-phone"></i>
+            </div>
+            <div class="info-texto">
+              <strong>Teléfono</strong>
+              <p>+57 (1) 234 5678<br>+57 300 123 4567</p>
+            </div>
+          </div>
+          
+          <div class="info-item">
+            <div class="info-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div class="info-texto">
+              <strong>Email</strong>
+              <p>info@automarket.co<br>soporte@automarket.co</p>
+            </div>
+          </div>
+          
+          <div class="info-item">
+            <div class="info-icon">
+              <i class="fas fa-clock"></i>
+            </div>
+            <div class="info-texto">
+              <strong>Horario</strong>
+              <p>Lunes a Viernes: 8:00 AM - 6:00 PM<br>Sábados: 9:00 AM - 2:00 PM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- MAPA DE GOOGLE -->
+      <div class="contacto-mapa">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31813.2635792456!2d-74.12345909169278!3d4.654945674728062!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9a308618d6d5%3A0xafb4429784208488!2sCentro%20de%20Gesti%C3%B3n%20de%20Mercados%2C%20Log%C3%ADstica%20y%20Tecnolog%C3%ADas%20de%20la%20Informaci%C3%B3n!5e0!3m2!1ses-419!2sco!4v1765846714555!5m2!1ses-419!2sco" 
+          width="100%" 
+          height="500" 
+          style="border:0; border-radius: 1rem;" 
+          allowfullscreen="" 
+          loading="lazy" 
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="contenedor">
+    <div class="footer-grid">
+      
+      <div class="footer-columna">
+        <div class="footer-logo">
+          <i class="fas fa-car"></i>
+          <span>AutoMarket</span>
+        </div>
+        <p class="footer-descripcion">
+          El marketplace #1 de vehículos en Colombia. Compra y vende con confianza.
+        </p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-columna">
+        <h4>Comprar</h4>
+        <ul>
+          <li><a href="#">Automóviles</a></li>
+          <li><a href="#">Motocicletas</a></li>
+          <li><a href="#">Camionetas</a></li>
+          <li><a href="#">Camiones</a></li>
+          <li><a href="#">Búsqueda Avanzada</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-columna">
+        <h4>Vender</h4>
+        <ul>
+          <li><a href="#">Publicar Vehículo</a></li>
+          <li><a href="#">Planes Premium</a></li>
+          <li><a href="#">Consejos de Venta</a></li>
+          <li><a href="#">Valuación Gratis</a></li>
+          <li><a href="#">Para Empresas</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-columna">
+        <h4>Recursos</h4>
+        <ul>
+          <li><a href="#">Centro de Ayuda</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Seguridad</a></li>
+          <li><a href="#">Términos y Condiciones</a></li>
+          <li><a href="#">Política de Privacidad</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-columna">
+        <h4>Contacto</h4>
+        <ul>
+          <li><i class="fas fa-phone"></i> +57 (1) 234 5678</li>
+          <li><i class="fas fa-envelope"></i> info@automarket.co</li>
+          <li><i class="fas fa-map-marker-alt"></i> Bogotá, Colombia</li>
+        </ul>
+        <div class="footer-apps">
+          <a href="#" class="app-badge">
+            <i class="fab fa-apple"></i> App Store
+          </a>
+          <a href="#" class="app-badge">
+            <i class="fab fa-google-play"></i> Google Play
+          </a>
+        </div>
+      </div>
+      
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2025 AutoMarket Colombia. Todos los derechos reservados.</p>
+      <p>Hecho con <i class="fas fa-heart"></i> en Colombia</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
